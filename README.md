@@ -26,7 +26,7 @@ I enjoy designing and building systems with a focus on:
 
 **Jobspot**: Jobs discovery platform
 
-**Custom PHP Framework**: Lightweight PHP framework built from the ground up
+**Charis Framework**: Lightweight PHP framework built from the ground up
 
 **Portfolio**: Personal developer portfolio
 
