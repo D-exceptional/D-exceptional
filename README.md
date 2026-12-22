@@ -22,11 +22,11 @@ I enjoy designing and building systems with a focus on:
 
 ### 📌 Featured Projects
 
+**Charis Framework**: Lightweight PHP framework built from the ground up
+
 **Shopcity**: Multivendor e-commerce platform
 
 **Jobspot**: Jobs discovery platform
-
-**Charis Framework**: Lightweight PHP framework built from the ground up
 
 **Portfolio**: Personal developer portfolio
 
